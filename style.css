@@ -1,0 +1,316 @@
+body {
+    background-color: rgb(184, 182, 182);
+    margin: 0px;
+}
+
+main {
+    margin-left: 65px;
+    margin-right: 65px;
+}
+
+h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+
+hr {
+    height: 1px;
+}
+
+td {
+    padding: 15px;
+}
+
+
+/* Classes */
+.header {
+    border-color : rgb(26, 23, 23);
+    border-style : solid;
+    border-radius: 4px;
+    border-width: 2px;
+    padding : px;
+    color : #e0e0e0;
+    background-image: url(/images/silly.jpg);
+    background-size : cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment :local;
+    text-shadow: 3px 4px 3px #756c6c, 0px 0px 2px white;
+    font-style: italic ;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header a {
+    text-decoration: none;
+    display: inline-block;
+    color: #e0e0e0;
+}
+
+.topletters:hover {
+    text-shadow: 3px 4px 3px #a8a8a8, 0px 0px 2px rgb(163, 163, 163);
+    color: #181818;
+}
+
+.topletters {
+    text-shadow: 2px 3px 0px #756c6c, 0px 0px 2px white;
+}
+
+.Box {
+    border-style : inset;
+    border-color : black;
+    border-radius : 20px;
+    border-width: 3px;
+    min-width : 75px;
+    width : 50%;
+    padding :14px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    
+
+}
+
+.longBox {
+    border-style : inset;
+    border-color : black;
+    border-radius : 20px;
+    border-width: 4px;
+    padding-inline-start: 10px;
+    min-width : 75px;
+    width : 100%;
+    padding :8px;
+}
+
+.border-Box {
+    margin : 0;
+    padding : 0;
+    display :flex;
+}
+
+#box1 {
+    margin : 25px;
+    background-color: rgb(180, 59, 59);
+    box-shadow: 3px 3px 5px rgb(255, 37, 37), -1px -1px 4px rgb(259, 37, 37);
+    border-color: #cf190c;
+    margin-left: 70px;
+    
+}
+
+#box2 {
+    margin: 35px;
+    margin-left: auto;
+    background-color: rgb(29, 27, 27);
+    color : white;
+    text-shadow: 0px 0px 2px #ff695e, 0px 0px 1px white;
+    
+}
+
+#box3 {
+    
+    background-color: rgb(29, 27, 27);
+    color : white;
+    text-shadow: 0px 0px 2px #ff695e, 0px 0px 1px white;
+    text-align: center;
+    align-items: center;
+}
+
+.custom-button {
+    background-color: #929292; 
+    color: #ffffff;            
+    border-style: groove;
+    border-width: 2px;
+  
+ 
+    padding: 4px 6px;        
+    font-size: 13px;           
+    font-weight: 550;          
+    border-radius: 13px;        
+  
+  
+    cursor: pointer;           /* Forces the mouse cursor to a hand pointer */
+    transition: all 0.3s ease; /* Smoothly animates hover state changes */
+}
+
+
+.custom-button:hover {
+  background-color: #bd5151; 
+  transform: translateY(-1px); 
+}
+
+
+.custom-button:active {
+  background-color: #570101; 
+  transform: translateY(1px);  
+}
+
+.tailEnd {
+    color : rgb(197, 195, 195);
+    background-color: rgb(54, 54, 54);
+    border-style: solid;
+    padding : 6px;
+}
+
+.dropDown button {
+    background-color: #929292;
+    margin-top: 5px;
+    padding : 10px 15px; 
+    border-radius: 7px;
+    border : none;
+    cursor: pointer;
+}
+
+.dropDown a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding : 10px 15px;
+}
+
+.dropDown .content {
+    display: none;
+    position: absolute;
+    background-color: #929292d7;
+    min-width: 100px;
+    box-shadow: 2px 2px 5px black;
+}
+
+.dropDown:hover .content {
+    display:block;
+}
+
+.dropDown:hover button {
+    background-color: #bd5151;
+}
+
+.dropDown a:hover {
+    background-color: #bd5151;
+}
+
+.dropDown {
+    display : inline-block;
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+.navbar {
+    height : 50px;
+    background-color: #1b1b1bec;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: grey;
+    padding : 0px;
+    margin : 0px;
+    overflow: hidden;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover{
+    background-color: #bd5151;
+}
+
+.navbar li{
+    float: left;
+}
+
+#outimg img{
+    border-style: groove;
+    border-color:#6e6d6d;
+}
+
+.list p{
+    float : left;
+    border-style: solid;
+    padding: 5px;
+    margin: 5px;
+    
+}
+
+.custom-background {
+    padding: 0px;
+    margin: 0px;
+    height: px;
+    border: #000000;
+    border-top : 1px;
+    border-bottom: 1px;
+    border-style: solid;
+    background-image: url(/images/carbonfiba.jpg);
+    background-size : cover;
+    background-position: center;
+    background-repeat: repeat;
+    background-attachment : fixed;
+    color : #e0e0e0;
+    text-shadow: 0px 0px 12px #00000049, 2px 2px rgb(255, 8, 8);
+}
+
+.custom-Photo {
+    text-align: center;
+}
+
+.custom-Photo img {
+    width: 70vw;
+    border-style: solid;
+    border-color: black; 
+    box-shadow: 1px 1px 12px black, -1px -1px 11px black;
+    border-color: hsla(180, 6%, 6%, 0.603)
+}
+
+.custom-Photo img:hover {
+    box-shadow: 0px 4px 20px rgb(255, 37, 37), -0px -4px 20px rgb(259, 37, 37);
+}
+
+.carousel {
+    margin: 100px auto;
+    width: 90%;
+    display: flex;
+    overflow-x: auto;
+    pointer-events: none;
+}
+
+.carousel::-webkit-scrollbar {
+    display : none;
+    overflow: hidden;
+    
+}
+
+.group {
+    display :flex;
+    align-items: center;
+    justify-content: center;
+    gap : 1em;
+    animation: spin 15s infinite linear;
+    padding-right : 1em;
+}
+
+.card img{
+    flex: 0 0 5em;
+    height: 5em;
+    padding: 1em;
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+}
+
+.bluelink {
+    text-decoration: none;
+    color: #0f0f0f;
+    text-align: center;
+    display: inline-block;
+}
+
+.bluelink:hover {
+    text-decoration: underline;
+}
+
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
